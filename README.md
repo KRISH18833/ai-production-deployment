@@ -2,6 +2,8 @@
 
 Production-hardened LLM API chatbot: per-IP Redis sliding-window rate limiting returning 429, Redis response caching for identical requests with expiry, per-call token and cost logging by model, and an aggregate spend endpoint. Deployed live with evidence of each protection.
 
+Live URL: **<https://ai-production-deployment.onrender.com>**
+
 ## Status
 
 Based on [`valentius-llm-chatbot`](https://github.com/KRISH18833/valentius-llm-chatbot) with its chat behavior unchanged:
@@ -11,7 +13,7 @@ Based on [`valentius-llm-chatbot`](https://github.com/KRISH18833/valentius-llm-c
 - `GET /admin/costs` — aggregate token usage and estimated cost (Bearer-protected; not rate limited)
 - `GET /health` — health/model info (not rate limited)
 
-All four protections described above are implemented and verified locally; live deployment is not done yet.
+All four protections described above are implemented and verified locally and on the live Render deployment (<https://ai-production-deployment.onrender.com>); see [`reports/EVIDENCE.md`](reports/EVIDENCE.md) for local evidence and [`reports/LIVE_DEPLOYMENT.md`](reports/LIVE_DEPLOYMENT.md) for live checks.
 
 Rate limiting returns `429` with `{"error":"rate_limit_exceeded","retry_after_seconds":N}` and a `Retry-After` header once a client IP exceeds `RATE_LIMIT_PER_MINUTE` requests in a 60-second sliding window (Redis key `ratelimit:{ip}`). If Redis is unreachable the limiter fails open and logs a warning. `X-Forwarded-For` is honored only when `TRUST_PROXY=true`.
 
@@ -113,6 +115,8 @@ python -c "import secrets; print(secrets.token_urlsafe(32))"
 `.env` is git-ignored and must never be committed.
 
 ## Deploy on Render
+
+Live deployment: **<https://ai-production-deployment.onrender.com>** (Blueprint `ai-production-deployment`; verified checks in [`reports/LIVE_DEPLOYMENT.md`](reports/LIVE_DEPLOYMENT.md)).
 
 The repository includes a [`render.yaml`](render.yaml) Blueprint that provisions:
 
