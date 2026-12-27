@@ -1,0 +1,43 @@
+phase,phase_index,overall_index,source_ip,message,status,x_cache,latency_ms,retry_after,conversation_id
+distinct,1,1,127.114.199.1,State Newton's first law of motion in one sentence.,200,MISS,1670.453,,56bfeeed-591f-4a04-9ad7-9c436748f2ef
+distinct,2,2,127.114.199.2,What is the SI unit of electrical resistance?,200,MISS,1575.742,,1eb67110-4e63-488f-b6e1-09ad70871ec8
+distinct,3,3,127.114.199.3,Define velocity and give its SI unit.,200,MISS,1157.329,,d4e8d151-ac73-48a4-acc9-f14deb8bcfdc
+distinct,4,4,127.114.199.4,What is the chemical formula for water?,200,MISS,1028.207,,832a755e-6ae7-46b3-bc52-e8cb6321f751
+distinct,5,5,127.114.199.5,Explain the difference between AC and DC current in one sentence.,200,MISS,2198.326,,71ce9198-13d3-452f-8b35-c1b8ddab27fd
+distinct,6,6,127.114.199.6,What does Kirchhoff's current law state?,200,MISS,1528.319,,02b75e06-0279-444e-8d2d-ad31d494ff52
+distinct,7,7,127.114.199.7,Define kinetic energy and give its SI unit.,200,MISS,1274.312,,cb5e3e04-ece1-4c69-a483-342d765e135b
+distinct,8,8,127.114.199.8,What is the standard value of acceleration due to gravity on Earth?,200,MISS,1376.354,,c0c165a3-a3cb-4d0e-aee0-0afe9154fb27
+distinct,9,9,127.114.199.9,Explain the function of a diode in a circuit.,200,MISS,1430.749,,73777164-2e3d-4157-81f1-a1be2c7250cc
+distinct,10,10,127.114.199.10,What is the Pythagorean theorem?,200,MISS,1147.852,,caf55f8f-e7a1-42ea-a14c-cf1d87f72e03
+distinct,11,11,127.114.199.11,Define wavelength and give its SI unit.,200,MISS,1229.511,,dc673167-19ab-490d-ae13-e619b1222980
+distinct,12,12,127.114.199.12,What is the difference between a conductor and an insulator?,200,MISS,2383.961,,f03568c8-f2e2-491c-a3d1-94cf54942967
+distinct,13,13,127.114.199.13,State the first law of thermodynamics.,200,MISS,1379.741,,da9f101b-2775-44a9-90bc-fca31fc3c621
+distinct,14,14,127.114.199.14,What is the binary representation of the decimal number 10?,200,MISS,2001.078,,5be3c016-e075-4044-83d7-c5a79f024983
+distinct,15,15,127.114.199.15,Explain what a pointer is in C programming.,200,MISS,2860.095,,e9677572-ae5d-43e2-aa9f-ebe4d5085cee
+distinct,16,16,127.114.199.16,What is the derivative of x squared with respect to x?,200,MISS,740.893,,99e761c0-ba5f-477b-96f7-30be1f3c9004
+distinct,17,17,127.114.199.17,Define electric current and give its SI unit.,200,MISS,956.282,,57b3ae90-4f39-4c6b-b617-bae1eb0b869c
+distinct,18,18,127.114.199.18,What is the purpose of a capacitor in a circuit?,200,MISS,2129.851,,bdd9a85a-ae59-45d3-a9d7-35c8e50f2fcb
+distinct,19,19,127.114.199.19,State Newton's third law of motion.,200,MISS,2645.794,,8e9e6169-15df-4f0b-979c-248881419707
+distinct,20,20,127.114.199.20,What is the atomic number of carbon?,200,MISS,2118.235,,b9030feb-6b91-49e1-9df8-098fecaf9b82
+distinct,21,21,127.114.199.21,Explain the difference between a stack and a queue.,200,MISS,2154.971,,de919d6e-b372-47f0-871b-e21d923dfb6a
+distinct,22,22,127.114.199.22,What is the SI unit of force?,200,MISS,1458.048,,72abd004-2b37-482c-a620-76c2453d9e57
+distinct,23,23,127.114.199.23,Define frequency and give its SI unit.,200,MISS,2377.991,,ff62d577-2892-4c45-b121-01afae3afe8b
+distinct,24,24,127.114.199.24,What does the central limit theorem state briefly?,200,MISS,2124.115,,a5db905f-5aa9-4b4a-89d7-af8fcc94670d
+distinct,25,25,127.114.199.25,Explain the difference between == and === in JavaScript.,200,MISS,2035.131,,6ad77aa9-088d-4de4-8fe8-d76f2ee906e6
+repeat,1,26,127.114.199.1,State Newton's first law of motion in one sentence.,200,HIT,31.001,,94e4272d-938a-4c8c-825b-029ab682b666
+repeat,2,27,127.114.199.2,What is the SI unit of electrical resistance?,200,HIT,29.998,,e66c45c1-3963-4397-8ab3-511f6d4a7192
+repeat,3,28,127.114.199.3,Define velocity and give its SI unit.,200,HIT,5.335,,cf250dd3-beda-4b0f-a1e6-a75d51df5452
+repeat,4,29,127.114.199.4,What is the chemical formula for water?,200,HIT,26.071,,31853651-dea3-4a81-bfac-f565c8a48772
+repeat,5,30,127.114.199.5,Explain the difference between AC and DC current in one sentence.,200,HIT,3.923,,7b216cae-9f47-4917-a5e2-993c73a25188
+burst,1,31,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,MISS,1330.146,,df81747a-f1be-49c1-93d1-74cf5140e400
+burst,2,32,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,HIT,2.566,,e4f020bf-a643-4e17-a331-6c0df5fa7b0e
+burst,3,33,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,HIT,2.262,,ea4888a0-931c-4fcd-b08e-119dfe587c82
+burst,4,34,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,HIT,2.316,,aba2368f-f95a-42b7-86a3-8119787cd1d1
+burst,5,35,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,HIT,2.358,,9224621e-8f77-44ef-b54e-6bef97ee1d24
+burst,6,36,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,HIT,2.269,,d24c6b04-5896-4f0c-be67-967afc827bb7
+burst,7,37,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,HIT,2.535,,59ad5631-1856-4fcb-9a8f-c0b68ceeda99
+burst,8,38,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,HIT,2.529,,8c5d2f40-6405-48b9-ac34-eb696da0ca85
+burst,9,39,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,HIT,2.521,,030d11b9-f0a9-452f-8288-cb80f9dc929d
+burst,10,40,127.114.199.200,Burst test: state the SI unit of power in one sentence.,200,HIT,2.091,,e209c2ad-2e4f-43ee-ad82-3811cec4e2c1
+burst,11,41,127.114.199.200,Burst test: state the SI unit of power in one sentence.,429,MISS,1.813,59,
+burst,12,42,127.114.199.200,Burst test: state the SI unit of power in one sentence.,429,MISS,1.764,59,
